@@ -1,0 +1,10 @@
+Java: 17.0.20.1+1-LTS
+SO/arquitetura: Mac OS X 26.5.2 / aarch64
+Processadores lógicos disponíveis à JVM: 10
+Threads avaliadas: [1, 2, 4, 8, 10]
+Repetições: 21; aquecimentos: 12
+OpenCL (JOCL 2.0.4): Apple M2 Pro (inicialização e compilação: 102821792 ns)
+Ordem de métodos embaralhada por rodada; semente: 20261201
+DonQuixote-388208.txt | bytes=2225840 | tokens=386784 | sha256=9fd57b68916774e41b6b782390aa9fd45ba84fa78d32a2d7e82cee020df15f7d
+Dracula-165307.txt | bytes=890389 | tokens=166773 | sha256=79383e7d877d51db6a2bd040f968022830400eb9a5aa428354edb3b88a5c06cd
+MobyDick-217452.txt | bytes=1276285 | tokens=222559 | sha256=a1c232871721c77d8e917bd703eb270de00d4310a195bf64f985687f83f08e44

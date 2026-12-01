@@ -1,0 +1,441 @@
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 1 | 9934 ocorrências em 0.521500 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 1 | 9934 ocorrências em 0.516042 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 1 | 9934 ocorrências em 0.336375 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 1 | 9934 ocorrências em 0.255250 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 1 | 9934 ocorrências em 0.248041 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 1 | 9934 ocorrências em 1.816333 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 1 | 9934 ocorrências em 0.616875 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 2 | 9934 ocorrências em 1.806708 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 2 | 9934 ocorrências em 0.323292 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 2 | 9934 ocorrências em 0.865167 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 2 | 9934 ocorrências em 0.348292 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 2 | 9934 ocorrências em 0.199500 ms | MEDIDO
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 2 | 9934 ocorrências em 0.552417 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 2 | 9934 ocorrências em 0.233916 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 3 | 9934 ocorrências em 1.809709 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 3 | 9934 ocorrências em 0.264708 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 3 | 9934 ocorrências em 0.596250 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 3 | 9934 ocorrências em 0.330167 ms | MEDIDO
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 3 | 9934 ocorrências em 0.575292 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 3 | 9934 ocorrências em 0.219542 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 3 | 9934 ocorrências em 0.238458 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 4 | 9934 ocorrências em 0.461209 ms | MEDIDO
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 4 | 9934 ocorrências em 0.559459 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 4 | 9934 ocorrências em 1.817792 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 4 | 9934 ocorrências em 0.634833 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 4 | 9934 ocorrências em 0.314750 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 4 | 9934 ocorrências em 0.253209 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 4 | 9934 ocorrências em 0.203083 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 5 | 9934 ocorrências em 0.326250 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 5 | 9934 ocorrências em 0.247958 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 5 | 9934 ocorrências em 0.565083 ms | MEDIDO
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 5 | 9934 ocorrências em 0.581875 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 5 | 9934 ocorrências em 0.697708 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 5 | 9934 ocorrências em 0.326125 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 5 | 9934 ocorrências em 1.574000 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 6 | 9934 ocorrências em 0.251500 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 6 | 9934 ocorrências em 0.309833 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 6 | 9934 ocorrências em 0.212416 ms | MEDIDO
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 6 | 9934 ocorrências em 0.524000 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 6 | 9934 ocorrências em 0.554083 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 6 | 9934 ocorrências em 0.226666 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 6 | 9934 ocorrências em 1.618000 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 7 | 9934 ocorrências em 0.336292 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 7 | 9934 ocorrências em 0.453333 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 7 | 9934 ocorrências em 0.334584 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 7 | 9934 ocorrências em 0.349708 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 7 | 9934 ocorrências em 0.569500 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 7 | 9934 ocorrências em 1.697875 ms | MEDIDO
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 7 | 9934 ocorrências em 0.644666 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 8 | 9934 ocorrências em 0.233000 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 8 | 9934 ocorrências em 0.285209 ms | MEDIDO
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 8 | 9934 ocorrências em 0.540708 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 8 | 9934 ocorrências em 1.624750 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 8 | 9934 ocorrências em 0.842208 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 8 | 9934 ocorrências em 0.333416 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 8 | 9934 ocorrências em 0.208375 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 9 | 9934 ocorrências em 0.621875 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 9 | 9934 ocorrências em 0.225000 ms | MEDIDO
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 9 | 9934 ocorrências em 0.598334 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 9 | 9934 ocorrências em 0.229333 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 9 | 9934 ocorrências em 0.309959 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 9 | 9934 ocorrências em 1.739625 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 9 | 9934 ocorrências em 0.196041 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 10 | 9934 ocorrências em 2.022667 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 10 | 9934 ocorrências em 0.405750 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 10 | 9934 ocorrências em 0.316250 ms | MEDIDO
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 10 | 9934 ocorrências em 0.587792 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 10 | 9934 ocorrências em 0.225583 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 10 | 9934 ocorrências em 0.578167 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 10 | 9934 ocorrências em 0.295750 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 11 | 9934 ocorrências em 0.288750 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 11 | 9934 ocorrências em 0.248459 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 11 | 9934 ocorrências em 0.359250 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 11 | 9934 ocorrências em 1.822959 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 11 | 9934 ocorrências em 0.592000 ms | MEDIDO
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 11 | 9934 ocorrências em 1.338583 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 11 | 9934 ocorrências em 0.289208 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 12 | 9934 ocorrências em 0.324750 ms | MEDIDO
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 12 | 9934 ocorrências em 0.558417 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 12 | 9934 ocorrências em 1.775166 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 12 | 9934 ocorrências em 0.261917 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 12 | 9934 ocorrências em 0.224583 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 12 | 9934 ocorrências em 0.567000 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 12 | 9934 ocorrências em 0.351958 ms | MEDIDO
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 13 | 9934 ocorrências em 0.591042 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 13 | 9934 ocorrências em 0.359042 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 13 | 9934 ocorrências em 0.458958 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 13 | 9934 ocorrências em 1.684125 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 13 | 9934 ocorrências em 0.565584 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 13 | 9934 ocorrências em 0.199542 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 13 | 9934 ocorrências em 0.257792 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 14 | 9934 ocorrências em 0.214125 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 14 | 9934 ocorrências em 0.200542 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 14 | 9934 ocorrências em 1.550500 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 14 | 9934 ocorrências em 0.334042 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 14 | 9934 ocorrências em 0.205125 ms | MEDIDO
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 14 | 9934 ocorrências em 0.570417 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 14 | 9934 ocorrências em 0.608625 ms | MEDIDO
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 15 | 9934 ocorrências em 0.679417 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 15 | 9934 ocorrências em 0.360917 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 15 | 9934 ocorrências em 0.313042 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 15 | 9934 ocorrências em 0.558792 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 15 | 9934 ocorrências em 0.193459 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 15 | 9934 ocorrências em 0.173458 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 15 | 9934 ocorrências em 1.753958 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 16 | 9934 ocorrências em 0.193333 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 16 | 9934 ocorrências em 0.322541 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 16 | 9934 ocorrências em 0.605292 ms | MEDIDO
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 16 | 9934 ocorrências em 0.525792 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 16 | 9934 ocorrências em 1.870291 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 16 | 9934 ocorrências em 0.227667 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 16 | 9934 ocorrências em 0.241333 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 17 | 9934 ocorrências em 0.190458 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 17 | 9934 ocorrências em 0.230416 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 17 | 9934 ocorrências em 1.597708 ms | MEDIDO
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 17 | 9934 ocorrências em 0.576250 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 17 | 9934 ocorrências em 0.316541 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 17 | 9934 ocorrências em 0.201458 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 17 | 9934 ocorrências em 0.567084 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 18 | 9934 ocorrências em 1.729667 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 18 | 9934 ocorrências em 0.317583 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 18 | 9934 ocorrências em 0.192417 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 18 | 9934 ocorrências em 0.201250 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 18 | 9934 ocorrências em 0.883708 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 18 | 9934 ocorrências em 0.513833 ms | MEDIDO
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 18 | 9934 ocorrências em 0.543584 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 19 | 9934 ocorrências em 0.551833 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 19 | 9934 ocorrências em 0.313333 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 19 | 9934 ocorrências em 0.229000 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 19 | 9934 ocorrências em 0.186209 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 19 | 9934 ocorrências em 1.988667 ms | MEDIDO
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 19 | 9934 ocorrências em 0.580167 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 19 | 9934 ocorrências em 0.316666 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 20 | 9934 ocorrências em 0.206125 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 20 | 9934 ocorrências em 0.556250 ms | MEDIDO
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 20 | 9934 ocorrências em 0.783792 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 20 | 9934 ocorrências em 1.820208 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 20 | 9934 ocorrências em 0.214167 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 20 | 9934 ocorrências em 0.327834 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 20 | 9934 ocorrências em 0.221125 ms | MEDIDO
+DonQuixote-388208.txt | ParallelGPU | rodada 21 | 9934 ocorrências em 1.570625 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (4 thread(s)) | rodada 21 | 9934 ocorrências em 0.203458 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (10 thread(s)) | rodada 21 | 9934 ocorrências em 0.196250 ms | MEDIDO
+DonQuixote-388208.txt | SerialCPU (1 thread(s)) | rodada 21 | 9934 ocorrências em 0.529958 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (2 thread(s)) | rodada 21 | 9934 ocorrências em 0.319625 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (1 thread(s)) | rodada 21 | 9934 ocorrências em 0.561541 ms | MEDIDO
+DonQuixote-388208.txt | ParallelCPU (8 thread(s)) | rodada 21 | 9934 ocorrências em 0.601583 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 1 | 3012 ocorrências em 0.215625 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 1 | 3012 ocorrências em 0.125042 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 1 | 3012 ocorrências em 0.200083 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 1 | 3012 ocorrências em 0.089833 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 1 | 3012 ocorrências em 0.101625 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 1 | 3012 ocorrências em 0.090875 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 1 | 3012 ocorrências em 0.934250 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 2 | 3012 ocorrências em 0.185167 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 2 | 3012 ocorrências em 0.096958 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 2 | 3012 ocorrências em 1.138375 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 2 | 3012 ocorrências em 0.104500 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 2 | 3012 ocorrências em 0.213417 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 2 | 3012 ocorrências em 0.116416 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 2 | 3012 ocorrências em 0.095084 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 3 | 3012 ocorrências em 0.098208 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 3 | 3012 ocorrências em 0.090375 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 3 | 3012 ocorrências em 0.186125 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 3 | 3012 ocorrências em 0.085958 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 3 | 3012 ocorrências em 0.126375 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 3 | 3012 ocorrências em 1.112500 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 3 | 3012 ocorrências em 0.268750 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 4 | 3012 ocorrências em 0.221375 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 4 | 3012 ocorrências em 0.091167 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 4 | 3012 ocorrências em 0.271042 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 4 | 3012 ocorrências em 1.510250 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 4 | 3012 ocorrências em 0.136584 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 4 | 3012 ocorrências em 0.209041 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 4 | 3012 ocorrências em 0.130708 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 5 | 3012 ocorrências em 0.094583 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 5 | 3012 ocorrências em 0.200750 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 5 | 3012 ocorrências em 0.141625 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 5 | 3012 ocorrências em 1.102791 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 5 | 3012 ocorrências em 0.109167 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 5 | 3012 ocorrências em 0.074458 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 5 | 3012 ocorrências em 0.218541 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 6 | 3012 ocorrências em 0.104417 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 6 | 3012 ocorrências em 0.128834 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 6 | 3012 ocorrências em 0.117291 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 6 | 3012 ocorrências em 0.075041 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 6 | 3012 ocorrências em 0.935958 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 6 | 3012 ocorrências em 0.208125 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 6 | 3012 ocorrências em 0.230750 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 7 | 3012 ocorrências em 0.145750 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 7 | 3012 ocorrências em 0.083750 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 7 | 3012 ocorrências em 0.223833 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 7 | 3012 ocorrências em 0.133791 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 7 | 3012 ocorrências em 0.275459 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 7 | 3012 ocorrências em 1.082125 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 7 | 3012 ocorrências em 0.128791 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 8 | 3012 ocorrências em 0.123750 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 8 | 3012 ocorrências em 0.207000 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 8 | 3012 ocorrências em 0.095417 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 8 | 3012 ocorrências em 0.130958 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 8 | 3012 ocorrências em 0.960708 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 8 | 3012 ocorrências em 0.136709 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 8 | 3012 ocorrências em 0.231167 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 9 | 3012 ocorrências em 0.123583 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 9 | 3012 ocorrências em 0.213625 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 9 | 3012 ocorrências em 0.095458 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 9 | 3012 ocorrências em 0.142416 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 9 | 3012 ocorrências em 1.901916 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 9 | 3012 ocorrências em 0.093417 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 9 | 3012 ocorrências em 0.196500 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 10 | 3012 ocorrências em 0.100916 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 10 | 3012 ocorrências em 0.097125 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 10 | 3012 ocorrências em 1.470667 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 10 | 3012 ocorrências em 0.310167 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 10 | 3012 ocorrências em 0.244375 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 10 | 3012 ocorrências em 0.147375 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 10 | 3012 ocorrências em 0.144792 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 11 | 3012 ocorrências em 0.149084 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 11 | 3012 ocorrências em 1.115625 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 11 | 3012 ocorrências em 0.110709 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 11 | 3012 ocorrências em 0.141417 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 11 | 3012 ocorrências em 0.117417 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 11 | 3012 ocorrências em 0.212458 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 11 | 3012 ocorrências em 0.187500 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 12 | 3012 ocorrências em 0.115709 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 12 | 3012 ocorrências em 0.106917 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 12 | 3012 ocorrências em 0.208709 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 12 | 3012 ocorrências em 1.026875 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 12 | 3012 ocorrências em 0.104208 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 12 | 3012 ocorrências em 0.119084 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 12 | 3012 ocorrências em 0.198083 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 13 | 3012 ocorrências em 0.128417 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 13 | 3012 ocorrências em 0.149542 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 13 | 3012 ocorrências em 0.199125 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 13 | 3012 ocorrências em 0.093959 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 13 | 3012 ocorrências em 0.250792 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 13 | 3012 ocorrências em 1.252917 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 13 | 3012 ocorrências em 0.105458 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 14 | 3012 ocorrências em 0.095791 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 14 | 3012 ocorrências em 0.090375 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 14 | 3012 ocorrências em 0.956458 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 14 | 3012 ocorrências em 0.213375 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 14 | 3012 ocorrências em 0.189625 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 14 | 3012 ocorrências em 0.095375 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 14 | 3012 ocorrências em 0.147042 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 15 | 3012 ocorrências em 0.092334 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 15 | 3012 ocorrências em 0.098333 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 15 | 3012 ocorrências em 0.198458 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 15 | 3012 ocorrências em 2.074291 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 15 | 3012 ocorrências em 0.187041 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 15 | 3012 ocorrências em 0.137000 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 15 | 3012 ocorrências em 0.096875 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 16 | 3012 ocorrências em 0.181416 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 16 | 3012 ocorrências em 0.096625 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 16 | 3012 ocorrências em 0.212000 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 16 | 3012 ocorrências em 0.177875 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 16 | 3012 ocorrências em 0.131917 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 16 | 3012 ocorrências em 0.244583 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 16 | 3012 ocorrências em 0.887666 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 17 | 3012 ocorrências em 0.102083 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 17 | 3012 ocorrências em 0.188125 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 17 | 3012 ocorrências em 0.163000 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 17 | 3012 ocorrências em 0.124833 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 17 | 3012 ocorrências em 0.231166 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 17 | 3012 ocorrências em 0.089750 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 17 | 3012 ocorrências em 1.236583 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 18 | 3012 ocorrências em 0.087500 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 18 | 3012 ocorrências em 0.207250 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 18 | 3012 ocorrências em 1.016667 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 18 | 3012 ocorrências em 0.088958 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 18 | 3012 ocorrências em 0.086750 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 18 | 3012 ocorrências em 0.199375 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 18 | 3012 ocorrências em 0.123750 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 19 | 3012 ocorrências em 0.098542 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 19 | 3012 ocorrências em 0.118083 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 19 | 3012 ocorrências em 1.660500 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 19 | 3012 ocorrências em 0.234708 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 19 | 3012 ocorrências em 0.217875 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 19 | 3012 ocorrências em 0.179625 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 19 | 3012 ocorrências em 0.227708 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 20 | 3012 ocorrências em 0.102042 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 20 | 3012 ocorrências em 0.095708 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 20 | 3012 ocorrências em 0.225584 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 20 | 3012 ocorrências em 0.112542 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 20 | 3012 ocorrências em 1.072625 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 20 | 3012 ocorrências em 0.219667 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 20 | 3012 ocorrências em 0.121959 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (4 thread(s)) | rodada 21 | 3012 ocorrências em 0.099250 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (2 thread(s)) | rodada 21 | 3012 ocorrências em 0.122916 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (8 thread(s)) | rodada 21 | 3012 ocorrências em 0.088792 ms | MEDIDO
+Dracula-165307.txt | SerialCPU (1 thread(s)) | rodada 21 | 3012 ocorrências em 0.207875 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (1 thread(s)) | rodada 21 | 3012 ocorrências em 0.204291 ms | MEDIDO
+Dracula-165307.txt | ParallelCPU (10 thread(s)) | rodada 21 | 3012 ocorrências em 0.091792 ms | MEDIDO
+Dracula-165307.txt | ParallelGPU | rodada 21 | 3012 ocorrências em 1.057292 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 1 | 4805 ocorrências em 1.060125 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 1 | 4805 ocorrências em 0.136334 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 1 | 4805 ocorrências em 0.152000 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 1 | 4805 ocorrências em 0.164458 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 1 | 4805 ocorrências em 0.108625 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 1 | 4805 ocorrências em 0.272375 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 1 | 4805 ocorrências em 0.254166 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 2 | 4805 ocorrências em 0.113292 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 2 | 4805 ocorrências em 0.151333 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 2 | 4805 ocorrências em 0.235584 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 2 | 4805 ocorrências em 2.026584 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 2 | 4805 ocorrências em 0.124375 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 2 | 4805 ocorrências em 0.286000 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 2 | 4805 ocorrências em 0.393584 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 3 | 4805 ocorrências em 0.289417 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 3 | 4805 ocorrências em 0.145417 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 3 | 4805 ocorrências em 0.193000 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 3 | 4805 ocorrências em 0.256834 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 3 | 4805 ocorrências em 1.612166 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 3 | 4805 ocorrências em 0.125333 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 3 | 4805 ocorrências em 0.156000 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 4 | 4805 ocorrências em 0.120083 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 4 | 4805 ocorrências em 0.116834 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 4 | 4805 ocorrências em 0.233041 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 4 | 4805 ocorrências em 0.160500 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 4 | 4805 ocorrências em 1.305333 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 4 | 4805 ocorrências em 0.114083 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 4 | 4805 ocorrências em 0.293875 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 5 | 4805 ocorrências em 0.295417 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 5 | 4805 ocorrências em 0.265000 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 5 | 4805 ocorrências em 0.114500 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 5 | 4805 ocorrências em 0.288917 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 5 | 4805 ocorrências em 1.524875 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 5 | 4805 ocorrências em 0.140833 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 5 | 4805 ocorrências em 0.150792 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 6 | 4805 ocorrências em 0.134625 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 6 | 4805 ocorrências em 1.189708 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 6 | 4805 ocorrências em 0.289959 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 6 | 4805 ocorrências em 0.100500 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 6 | 4805 ocorrências em 0.305750 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 6 | 4805 ocorrências em 0.138459 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 6 | 4805 ocorrências em 0.130959 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 7 | 4805 ocorrências em 0.250166 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 7 | 4805 ocorrências em 0.117375 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 7 | 4805 ocorrências em 0.146000 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 7 | 4805 ocorrências em 0.255917 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 7 | 4805 ocorrências em 2.120625 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 7 | 4805 ocorrências em 0.406500 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 7 | 4805 ocorrências em 0.278917 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 8 | 4805 ocorrências em 0.307542 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 8 | 4805 ocorrências em 0.162083 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 8 | 4805 ocorrências em 0.136250 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 8 | 4805 ocorrências em 0.137250 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 8 | 4805 ocorrências em 0.121833 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 8 | 4805 ocorrências em 1.433750 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 8 | 4805 ocorrências em 0.274792 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 9 | 4805 ocorrências em 0.115834 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 9 | 4805 ocorrências em 0.141708 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 9 | 4805 ocorrências em 0.128375 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 9 | 4805 ocorrências em 0.118500 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 9 | 4805 ocorrências em 0.251458 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 9 | 4805 ocorrências em 0.261958 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 9 | 4805 ocorrências em 1.422791 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 10 | 4805 ocorrências em 0.150541 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 10 | 4805 ocorrências em 0.107666 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 10 | 4805 ocorrências em 0.133291 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 10 | 4805 ocorrências em 0.138875 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 10 | 4805 ocorrências em 0.255417 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 10 | 4805 ocorrências em 0.236791 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 10 | 4805 ocorrências em 1.582167 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 11 | 4805 ocorrências em 0.166166 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 11 | 4805 ocorrências em 0.261500 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 11 | 4805 ocorrências em 0.181208 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 11 | 4805 ocorrências em 0.107250 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 11 | 4805 ocorrências em 0.254708 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 11 | 4805 ocorrências em 0.205250 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 11 | 4805 ocorrências em 1.474417 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 12 | 4805 ocorrências em 0.303875 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 12 | 4805 ocorrências em 0.137083 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 12 | 4805 ocorrências em 0.147750 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 12 | 4805 ocorrências em 0.145583 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 12 | 4805 ocorrências em 0.162708 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 12 | 4805 ocorrências em 0.247583 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 12 | 4805 ocorrências em 1.884958 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 13 | 4805 ocorrências em 0.148375 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 13 | 4805 ocorrências em 1.303667 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 13 | 4805 ocorrências em 0.167542 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 13 | 4805 ocorrências em 0.367875 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 13 | 4805 ocorrências em 0.261208 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 13 | 4805 ocorrências em 0.242083 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 13 | 4805 ocorrências em 0.250541 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 14 | 4805 ocorrências em 0.270292 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 14 | 4805 ocorrências em 0.274542 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 14 | 4805 ocorrências em 0.494917 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 14 | 4805 ocorrências em 1.370000 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 14 | 4805 ocorrências em 0.170375 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 14 | 4805 ocorrências em 0.167917 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 14 | 4805 ocorrências em 0.160583 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 15 | 4805 ocorrências em 1.913083 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 15 | 4805 ocorrências em 0.395250 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 15 | 4805 ocorrências em 0.245000 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 15 | 4805 ocorrências em 0.182750 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 15 | 4805 ocorrências em 0.163958 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 15 | 4805 ocorrências em 0.285167 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 15 | 4805 ocorrências em 0.166042 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 16 | 4805 ocorrências em 0.157959 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 16 | 4805 ocorrências em 0.153459 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 16 | 4805 ocorrências em 0.137500 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 16 | 4805 ocorrências em 0.107291 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 16 | 4805 ocorrências em 0.242417 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 16 | 4805 ocorrências em 1.284791 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 16 | 4805 ocorrências em 0.275458 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 17 | 4805 ocorrências em 0.264166 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 17 | 4805 ocorrências em 0.249125 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 17 | 4805 ocorrências em 0.144500 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 17 | 4805 ocorrências em 0.206875 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 17 | 4805 ocorrências em 1.424667 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 17 | 4805 ocorrências em 0.138166 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 17 | 4805 ocorrências em 0.127000 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 18 | 4805 ocorrências em 1.297875 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 18 | 4805 ocorrências em 0.278708 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 18 | 4805 ocorrências em 0.271666 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 18 | 4805 ocorrências em 0.192625 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 18 | 4805 ocorrências em 0.194500 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 18 | 4805 ocorrências em 0.146709 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 18 | 4805 ocorrências em 0.278000 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 19 | 4805 ocorrências em 0.242417 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 19 | 4805 ocorrências em 0.150917 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 19 | 4805 ocorrências em 0.152167 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 19 | 4805 ocorrências em 1.078041 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 19 | 4805 ocorrências em 0.169875 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 19 | 4805 ocorrências em 0.134584 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 19 | 4805 ocorrências em 0.248792 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 20 | 4805 ocorrências em 1.118167 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 20 | 4805 ocorrências em 0.162292 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 20 | 4805 ocorrências em 0.127125 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 20 | 4805 ocorrências em 0.147250 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 20 | 4805 ocorrências em 0.244750 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 20 | 4805 ocorrências em 0.125666 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 20 | 4805 ocorrências em 0.265583 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (10 thread(s)) | rodada 21 | 4805 ocorrências em 0.120458 ms | MEDIDO
+MobyDick-217452.txt | ParallelGPU | rodada 21 | 4805 ocorrências em 2.549250 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (2 thread(s)) | rodada 21 | 4805 ocorrências em 0.159917 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (4 thread(s)) | rodada 21 | 4805 ocorrências em 0.325292 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (1 thread(s)) | rodada 21 | 4805 ocorrências em 0.296250 ms | MEDIDO
+MobyDick-217452.txt | ParallelCPU (8 thread(s)) | rodada 21 | 4805 ocorrências em 0.148500 ms | MEDIDO
+MobyDick-217452.txt | SerialCPU (1 thread(s)) | rodada 21 | 4805 ocorrências em 0.258584 ms | MEDIDO
